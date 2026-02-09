@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sample-session-1",
+    "prompt_id": "v1.0",
+    "prompt_version": "v1.0",
+    "recording_ids": ["sample-recording-1", "sample-recording-2"],
+    "conversation_log": [
+      {
+        "role": "ai",
+        "text": "Sample question generated from the recordings.",
+        "recordingRefs": ["Jan 1 10:00"]
+      },
+      {
+        "role": "user",
+        "text": "Sample user reply."
+      }
+    ],
+    "created_at": "2026-02-01T10:00:00",
+    "overall_rating": 4,
+    "action_planned": false,
+    "action_description": "",
+    "feedback": [
+      {
+        "question_order": 1,
+        "question_text": "Sample question generated from the recordings.",
+        "usefulness_score": 4,
+        "feedback_tags": ["很有启发"],
+        "feedback_text": "Sample feedback."
+      }
+    ]
+  }
+]

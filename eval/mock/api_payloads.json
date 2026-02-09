@@ -1,0 +1,28 @@
+{
+  "start_conversation": {
+    "prompt_id": "v1.0",
+    "recording_ids": ["sample-recording-1", "sample-recording-2"]
+  },
+  "send_message": {
+    "text": "Sample user message for API payload example."
+  },
+  "submit_feedback": {
+    "overall_rating": 4,
+    "action_planned": true,
+    "action_description": "Sample action description.",
+    "question_feedback": [
+      {
+        "question_order": 1,
+        "question_text": "Sample question from the assistant?",
+        "usefulness_score": 5,
+        "feedback_tags": ["很有启发"],
+        "feedback_text": "Sample feedback."
+      }
+    ]
+  },
+  "create_prompt": {
+    "version": "v1.2",
+    "name": "项目问题挖掘器 - 强化行动",
+    "text": "请基于录音内容给出明确的行动建议和提问。"
+  }
+}

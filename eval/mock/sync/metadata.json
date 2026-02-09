@@ -1,0 +1,18 @@
+{
+  "recordings": [
+    {
+      "created_at": "2026-02-01T10:00:00Z",
+      "duration": "01:00",
+      "id": "sample-recording-1",
+      "timestamp": "Jan 1 10:00",
+      "transcript": "Sample recording transcript for UI preview."
+    },
+    {
+      "created_at": "2026-02-02T14:30:00Z",
+      "duration": "00:45",
+      "id": "sample-recording-2",
+      "timestamp": "Jan 2 14:30",
+      "transcript": "Another sample transcript used for testing views."
+    }
+  ]
+}

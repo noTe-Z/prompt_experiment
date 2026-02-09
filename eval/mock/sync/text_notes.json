@@ -1,0 +1,10 @@
+[
+  {
+    "content": "Sample note content for UI preview.",
+    "created_at": "2026-02-01T10:00:00Z",
+    "id": "sample-note-1",
+    "recording_ids": ["sample-recording-1"],
+    "title": "Sample Note",
+    "updated_at": "2026-02-01T10:00:00Z"
+  }
+]
